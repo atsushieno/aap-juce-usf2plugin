@@ -1,6 +1,6 @@
 # aap-juce-usf2plugin
 
-This project ports [USF2Plugin](https://github.com/atsushieno/usf2plugin) to [Audio Plugins for Android](https://github.com/atsushieno/aap-core) using [aap-juce](https://github.com/atsushieno/aap-juce).
+This project ports [USF2Plugin](https://github.com/atsushieno/usf2plugin) to [AOSP Audio Plugins](https://github.com/atsushieno/aap-core) using [aap-juce](https://github.com/atsushieno/aap-juce).
 
 The Android build is a self-contained General MIDI instrument using the bundled
 GeneralUser GS SoundFont. More SoundFonts come through the soundpack libraries
